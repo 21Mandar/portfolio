@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mandar Arun | AI &amp; ML Engineer</title>
+<meta name="description" content="Mandar Arun: MS Data Science student at Northeastern building RAG, agentic AI and machine learning systems.">
+<script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}document.documentElement.className='js';</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Manrope:wght@400;600;700;800&display=swap">
+<style>
+:root{--bg:#0a0e13;--surface:#121a23;--surface2:#18222d;--line:#223041;--text:#e8eef5;--muted:#93a2b5;--accent:#34d399;--accent-ink:#04130d;--amber:#fbbf24;--sky:#7cc4ff;--trace:52,211,153;--shadow:0 12px 40px rgba(0,0,0,.45);--r:14px;color-scheme:dark}
+:root[data-theme="light"]{--bg:#f3f5f0;--surface:#ffffff;--surface2:#eef2ec;--line:#d6ded3;--text:#0e1612;--muted:#566559;--accent:#0b8f61;--accent-ink:#ffffff;--amber:#a85a06;--sky:#1a64a8;--trace:11,143,97;--shadow:0 12px 34px rgba(20,40,28,.12);color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 520px at 88% -8%,rgba(var(--trace),.13),transparent 60%),radial-gradient(700px 480px at -10% 40%,rgba(var(--trace),.06),transparent 60%),var(--bg);background-attachment:fixed;color:var(--text);font:16px/1.65 "Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;transition:background-color .3s,color .3s}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.mono,.eyebrow,.metric,.tag,.skill,.stat .l,.badge,.sub{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace}
+#circuit{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.shell{display:grid;grid-template-columns:290px minmax(0,1fr);gap:64px;max-width:1200px;margin:0 auto;padding:0 28px}
+.rail{position:sticky;top:0;height:100vh;padding:44px 0 28px;display:flex;flex-direction:column;gap:16px}
+.ring{position:relative;width:152px;height:152px;flex:none}
+.ring svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.ring .track{fill:none;stroke:var(--line);stroke-width:3}
+.ring .prog{fill:none;stroke:var(--accent);stroke-width:3;stroke-linecap:round;stroke-dasharray:452.4;stroke-dashoffset:452.4}
+.ring img{position:absolute;inset:11px;width:calc(100% - 22px);height:calc(100% - 22px);border-radius:50%;object-fit:cover;box-shadow:var(--shadow)}
+.rail h1{margin:6px 0 0;font-size:30px;line-height:1.1;letter-spacing:.01em;text-transform:uppercase;font-weight:800}
+.role{margin:0;font-size:17px;color:var(--text);min-height:1.7em}
+.role .t{color:var(--accent);font-weight:700}
+.cursor{display:inline-block;width:2px;height:1.05em;background:var(--accent);margin-left:2px;vertical-align:text-bottom;animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.sub{margin:0;font-size:12.5px;color:var(--muted)}
+.badge{display:inline-flex;align-items:center;gap:9px;align-self:flex-start;font-size:12px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--muted)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 rgba(var(--trace),.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(var(--trace),0)}100%{box-shadow:0 0 0 0 rgba(var(--trace),0)}}
+.sidenav{display:flex;flex-direction:column;margin:10px 0 0;border-left:1px solid var(--line)}
+.sidenav a{position:relative;color:var(--muted);font-size:14.5px;padding:6px 16px;transition:color .2s}
+.sidenav a:hover{color:var(--text);text-decoration:none}
+.sidenav a::before{content:"";position:absolute;left:-1px;top:6px;bottom:6px;width:2px;background:var(--accent);transform:scaleY(0);transition:transform .25s}
+.sidenav a.active{color:var(--text)}.sidenav a.active::before{transform:scaleY(1)}
+.themebtn{margin-top:auto;align-self:flex-start;background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:8px 14px;font:600 13px "Manrope",sans-serif;cursor:pointer}
+.themebtn:hover{border-color:var(--accent)}
+main{padding:44px 0 80px;min-width:0}
+.intro-block{padding:20px 0 44px}
+.lead{font-size:clamp(20px,2.4vw,26px);line-height:1.5;max-width:44ch;margin:0 0 30px;font-weight:600;letter-spacing:-.005em}
+.lead b{color:var(--accent);font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.stat{padding:16px 18px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+.stat .v{font-size:30px;font-weight:800;line-height:1.1}
+.stat:nth-child(1) .v{color:var(--accent)}.stat:nth-child(2) .v{color:var(--amber)}.stat:nth-child(3) .v{color:var(--sky)}
+.stat .l{font-size:11.5px;color:var(--muted);margin-top:6px;line-height:1.45}
+section{padding:52px 0 8px;border-top:1px solid var(--line);scroll-margin-top:20px}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+h2{font-size:clamp(26px,3.2vw,34px);line-height:1.15;margin:0 0 6px;letter-spacing:-.01em}
+.lede{color:var(--muted);margin:0 0 26px;max-width:60ch}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:24px 26px;transition:border-color .2s,box-shadow .2s}
+.card:hover{border-color:rgba(var(--trace),.55);box-shadow:var(--shadow)}
+.card h3{margin:0 0 6px;font-size:21px;line-height:1.25}
+.card ul{margin:0 0 14px;padding-left:20px}.card li{margin-bottom:5px}
+.snaps{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:18px}
+.snap{border:1px dashed var(--line);border-radius:12px;padding:14px 16px}
+.snap .v{font-size:24px;font-weight:800}.snap:nth-child(odd) .v{color:var(--accent)}.snap:nth-child(even) .v{color:var(--amber)}
+.snap .l{font-size:12.5px;color:var(--muted);line-height:1.45;margin-top:4px}
+.stack{display:flex;flex-direction:column;gap:16px}
+.exp-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;margin-bottom:10px}
+.exp-head .org{color:var(--muted)}.exp-head .when{color:var(--muted);font-size:14px;text-align:right}
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.gpa{float:right;font-weight:800;color:var(--accent)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.fbtn{font:600 13.5px "Manrope",sans-serif;background:var(--surface);color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:7px 15px;cursor:pointer}
+.fbtn span{font-family:"JetBrains Mono",monospace;font-size:11px;margin-left:7px;opacity:.8}
+.fbtn[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.project{display:flex;padding:0;overflow:hidden;transform-style:preserve-3d}
+.project.hide{display:none}
+.tilt-in{padding:24px 26px;display:flex;flex-direction:column;width:100%}
+.project .intro{color:var(--muted);margin:0 0 12px;font-size:15px}
+.project ul{font-size:14.5px}
+.metrics{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.metric{font-size:11.5px;padding:3px 9px;border-radius:6px;background:rgba(var(--trace),.14);color:var(--accent);font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.tag{font-size:11px;padding:2px 8px;border:1px solid var(--line);border-radius:6px;color:var(--muted)}
+.links{display:flex;gap:16px;margin-top:auto;font-size:14.5px;font-weight:600}
+.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.skillgroup h3{font-size:16px;margin-bottom:14px}
+.skrow{display:flex;flex-wrap:wrap;gap:8px}
+.skill{font-size:12.5px;color:var(--text);background:var(--surface2);border:1px solid var(--line);border-radius:8px;padding:4px 11px;cursor:default;transition:transform .22s cubic-bezier(.3,1.5,.5,1),border-color .2s}
+.skill.strong{border-color:var(--accent);color:var(--accent)}
+.skill:hover,.skill:focus-visible,.skill.hot{transform:scale(1.14);border-color:var(--accent);position:relative;z-index:2}
+.tip{position:fixed;z-index:30;max-width:300px;padding:14px 16px;border-radius:12px;font-size:14px;line-height:1.5;color:var(--text);background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .15s}
+.tip.show{opacity:1}.tip .u{display:block;margin-top:8px;color:var(--accent)}
+.beyond{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.beyond p{margin:0;color:var(--muted)}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.ccard{display:block;color:var(--text);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;background:var(--surface);transition:border-color .2s,transform .2s}
+.ccard:hover{text-decoration:none;border-color:var(--accent);transform:translateY(-3px)}
+.ccard .k{font-family:"JetBrains Mono",monospace;font-size:11.5px;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+.ccard .val{font-weight:700;word-break:break-all}
+.ccard.main{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.ccard.main .k{color:inherit;opacity:.75}
+footer{padding:30px 0 10px;color:var(--muted);font-size:13px}
+.js .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media(max-width:980px){
+  .shell{grid-template-columns:1fr;gap:0;padding:0 18px}
+  .rail{position:static;height:auto;padding:30px 0 6px;display:grid;grid-template-columns:auto 1fr;column-gap:20px;align-items:center}
+  .ring{width:112px;height:112px;grid-row:1/4}.rail h1{font-size:24px}
+  .rail .badge{grid-column:1/-1;margin-top:8px}
+  .sidenav{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;border-left:0;gap:2px 4px;margin-top:6px}
+  .sidenav a{padding:4px 10px}.sidenav a::before{display:none}.sidenav a.active{color:var(--accent)}
+  .themebtn{grid-column:1/-1;margin-top:8px}
+  main{padding-top:16px}
+}
+@media(max-width:700px){.pgrid,.skills{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="shell">
+<aside class="rail">
+  <div class="ring"><svg viewBox="0 0 152 152" aria-hidden="true"><circle class="track" cx="76" cy="76" r="72"/><circle class="prog" cx="76" cy="76" r="72"/></svg><img src="profile.jpg" width="800" height="800" alt="Portrait of Mandar Arun"></div>
+  <h1>Mandar Arun</h1>
+  <p class="role">Building <span class="t" id="typed"></span><span class="cursor"></span></p>
+  <p class="sub">MS Data Science &middot; Northeastern &middot; Boston, MA</p>
+  <div class="badge"><span class="dot"></span>Open to AI/ML internships &amp; co-ops</div>
+  <nav class="sidenav" aria-label="Sections">
+    <a href="#experience">Experience</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#beyond">Beyond work</a><a href="#contact">Contact</a>
+  </nav>
+  <button class="themebtn" id="theme" type="button">Switch to light</button>
+</aside>
+<main>
+  <div class="intro-block">
+    <p class="lead reveal">Data Science student at Northeastern building <b>RAG</b>, <b>agentic AI</b> and <b>machine learning</b> systems. Before grad school: an Associate Data Engineer at Caterpillar and an Associate Python Developer at Toyota Kirloskar Motor, with a twist of Mechanical Engineering.</p>
+    <div class="stats reveal">
+      <div class="stat"><div class="v">10</div><div class="l">projects, 6 deployed as live apps</div></div>
+      <div class="stat"><div class="v">2</div><div class="l">industry roles before the MS</div></div>
+      <div class="stat"><div class="v">390K</div><div class="l">inferences in one weather stress test</div></div>
+      <div class="stat"><div class="v">34</div><div class="l">labeled questions testing my SEC-filings agent</div></div>
+    </div>
+  </div>
+
+  <section id="experience">
+    <div class="eyebrow">Experience</div><h2>Where I&rsquo;ve worked</h2>
+    <p class="lede">Data pipelines at Caterpillar, then a real-time vision system on a Toyota assembly line.</p>
+    <div class="snaps reveal">
+      <div class="snap"><div class="v">&lt; 2 s</div><div class="l">verification latency on the assembly line</div></div>
+      <div class="snap"><div class="v">+35%</div><div class="l">accuracy over manual verification</div></div>
+      <div class="snap"><div class="v">~1 s</div><div class="l">saved per vehicle in sub-assembly</div></div>
+      <div class="snap"><div class="v">ETL</div><div class="l">Python and SQL pipelines in Snowflake feeding Power BI at Caterpillar</div></div>
+    </div>
+    <div class="stack">
+      <article class="card reveal">
+        <div class="exp-head"><div><h3>Associate Data Engineer</h3><div class="org">Caterpillar Inc &middot; Bengaluru, India</div></div><div class="when">Nov 2024 &ndash; Jul 2025</div></div>
+        <ul>
+          <li>Worked in a Snowflake data warehouse, building and maintaining data pipelines in Python and SQL that fed Power BI dashboards used for business reporting and decision-making.</li>
+          <li>Automated routine workflows using Microsoft Power Automate, reducing manual processing time from hours to minutes.</li>
+          <li>Performed data validation and quality checks on supplier and vendor records, catching inconsistencies before they reached downstream reporting.</li>
+        </ul>
+        <div class="tags"><span class="tag">Snowflake</span><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Power BI</span><span class="tag">Power Automate</span></div>
+      </article>
+      <article class="card reveal">
+        <div class="exp-head"><div><h3>Associate Python Developer</h3><div class="org">Toyota Kirloskar Motor &middot; Bidadi, India</div></div><div class="when">Jul 2024 &ndash; Sep 2024</div></div>
+        <ul>
+          <li>Developed a real-time Python system for automotive assembly-line verification, reducing latency to under 2 seconds.</li>
+          <li>Trained a classification model across varying conditions, increasing verification accuracy by 35% over manual methods.</li>
+          <li>Improved production throughput by automating the specification-to-nomenclature verification process, cutting sub-assembly operational time by nearly 1 second per vehicle.</li>
+        </ul>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Computer vision</span><span class="tag">Classification</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="eyebrow">Education</div><h2>Where I&rsquo;ve studied</h2>
+    <div class="edu">
+      <article class="card reveal"><span class="gpa mono">GPA 3.4</span><h3>MS, Data Science</h3><div class="org" style="color:var(--muted)">Northeastern University &middot; Boston, MA &middot; Apr 2027</div>
+        <p style="margin:12px 0 0;color:var(--muted);font-size:15px"><b style="color:var(--text)">Coursework:</b> Agentic AI, Machine Learning, Algorithms, NLP, Database Management Systems</p></article>
+      <article class="card reveal"><span class="gpa mono">GPA 3.6</span><h3>BE, Mechanical Engineering</h3><div class="org" style="color:var(--muted)">BMS College of Engineering &middot; Bengaluru, India &middot; Jul 2025</div>
+        <p style="margin:12px 0 0;color:var(--muted);font-size:15px"><b style="color:var(--text)">Coursework:</b> AI and ML for Mechanical Engineers, Mathematical Concepts using Python, Complex Analysis and Statistical Methods</p></article>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="eyebrow">Projects</div><h2>Things I&rsquo;ve built</h2>
+    <p class="lede">Agents and retrieval, applied machine learning, and data pipelines. Filter by type.</p>
+    <div class="filters" role="group" aria-label="Filter projects"><button class="fbtn" data-f="all" aria-pressed="true">All<span>10</span></button><button class="fbtn" data-f="ai" aria-pressed="false">LLMs & agents<span>5</span></button><button class="fbtn" data-f="ml" aria-pressed="false">Machine learning<span>3</span></button><button class="fbtn" data-f="data" aria-pressed="false">Data engineering<span>2</span></button></div>
+    <div class="pgrid">
+<article class="card project reveal" data-cat="ai"><div class="tilt-in"><div class="eyebrow">LLMs & agents</div><h3>Agentic RAG over SEC Filings</h3><p class="intro">An agent that answers questions about NVIDIA, AMD and Micron 10-K filings and checks whether its evidence is enough before it answers.</p><ul><li>Pinecone index over 9 filings, five retrieval strategies (dense, filtered, multi-query RRF, Cohere rerank, BM25 hybrid) and a LangGraph agent that retries up to three times.</li><li>A simpler retrieval-ladder agent beat the diagnosis agent 0.93 to 0.64 on 14 labeled questions (single run); I traced why and added a verdict policy, CI and a 34-question benchmark. Live on Render.</li></ul><div class="metrics"><span class="metric">0.93 vs 0.64</span><span class="metric">34 eval questions</span><span class="metric">9 filings</span></div><div class="tags"><span class="tag">Pinecone</span><span class="tag">Cohere Rerank</span><span class="tag">LangGraph</span><span class="tag">Gemini</span><span class="tag">BM25</span><span class="tag">GitHub Actions</span><span class="tag">Python</span><span class="tag">Render</span></div><div class="links"><a class="link" href="https://github.com/21Mandar/Agentic_RAG_over_SEC_Filings" target="_blank" rel="noopener">Code</a><a class="link" href="https://sec-filings-agent-pmtr.onrender.com" target="_blank" rel="noopener">Live demo</a></div></div></article>
+<article class="card project reveal" data-cat="ai"><div class="tilt-in"><div class="eyebrow">LLMs & agents</div><h3>Agentic Trip Planner</h3><p class="intro">A conversational trip-planning agent with memory that gives a source link for every recommendation.</p><ul><li>LangChain agent on Gemini with LangGraph memory and five tools: Open-Meteo, Ticketmaster, and Tavily for attractions, restaurants and transit.</li><li>Returns a sourced plan and a structured JSON itinerary, never invents hours or prices (unknown stays unknown), and is live on Render.</li></ul><div class="metrics"><span class="metric">5 tools</span><span class="metric">3 live APIs</span><span class="metric">live on Render</span></div><div class="tags"><span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">Gemini</span><span class="tag">Tool use</span><span class="tag">Structured output</span><span class="tag">Gradio</span><span class="tag">Python</span><span class="tag">Render</span></div><div class="links"><a class="link" href="https://github.com/21Mandar/Agentic_Trip_Planner" target="_blank" rel="noopener">Code</a><a class="link" href="https://mandar-dada1-trip-planner.onrender.com/" target="_blank" rel="noopener">Live demo</a></div></div></article>
+<article class="card project reveal" data-cat="ai"><div class="tilt-in"><div class="eyebrow">LLMs & agents</div><h3>PaperPilot</h3><p class="intro">RAG document Q&amp;A with an agentic retrieval mode.</p><ul><li>sentence-transformers + FAISS retrieval, a local Qwen2.5 model, and an optional Claude API tool-use loop that re-searches and verifies citations.</li><li>Recall@3 of 1.00 at about 31 ms median retrieval latency; a few-shot example lifted the citation rate from 0% to 100%. CI runs 17 tests; live on Hugging Face Spaces.</li></ul><div class="metrics"><span class="metric">recall@3 1.00</span><span class="metric">~31 ms retrieval</span><span class="metric">17 tests</span></div><div class="tags"><span class="tag">FAISS</span><span class="tag">Claude API</span><span class="tag">Streamlit</span><span class="tag">Docker</span><span class="tag">GitHub Actions</span></div><div class="links"><a class="link" href="https://github.com/21Mandar/PaperPilot" target="_blank" rel="noopener">Code</a></div></div></article>
+<article class="card project reveal" data-cat="ai"><div class="tilt-in"><div class="eyebrow">LLMs & agents</div><h3>Lost in Handoff</h3><p class="intro">A four-person CS 6983 project on how one wrong fact spreads through a three-agent customer-service pipeline, and which defenses stop it.</p><ul><li>Intake, read-only researcher and write-enabled executor agents in LangGraph on &tau;&sup2;-bench retail tasks with Qwen3-8B; four planted fault types and five defenses make 31 conditions.</li><li>My part: a script that picks fault targets from each task&rsquo;s gold actions with no model calls, plus tests and fixes to the researcher and intake handoffs. Pilot results (10 tasks, 1 trial) are preliminary.</li></ul><div class="metrics"><span class="metric">31 conditions</span><span class="metric">189 offline tests</span><span class="metric">team of 4</span></div><div class="tags"><span class="tag">LangGraph</span><span class="tag">Ollama</span><span class="tag">Qwen3-8B</span><span class="tag">&tau;&sup2;-bench</span><span class="tag">Python</span></div><div class="links"><a class="link" href="https://github.com/21Mandar/lost-in-handoff" target="_blank" rel="noopener">Code (team project)</a></div></div></article>
+<article class="card project reveal" data-cat="ai"><div class="tilt-in"><div class="eyebrow">LLMs & agents</div><h3>Bug-Fixing Agent Team</h3><p class="intro">A course assignment where I ran a multi-agent bug-fixing team (triage, fixer, verifier) head to head against a single-agent baseline and wrote up the cost trade-off.</p><ul><li>Ran both systems on 10 issues (7 bugs, 2 not-a-bug, 1 enhancement) with Claude Haiku in every role, two runs each; both resolved 10/10 with 0 false claims.</li><li>The team used about 7&times; the model calls, 3.1&times; the tokens and 2.2&times; the time. With no mistakes for the verifier to catch the benchmark hit a ceiling, so it needs a harder repo or a weaker model. Live demo on Render.</li></ul><div class="metrics"><span class="metric">10/10 vs 10/10</span><span class="metric">~7x model calls</span><span class="metric">~3.1x tokens</span></div><div class="tags"><span class="tag">Multi-agent</span><span class="tag">Claude Haiku</span><span class="tag">Evaluation</span><span class="tag">Python</span><span class="tag">Render</span></div><div class="links"><a class="link" href="https://github.com/21Mandar/Bug-Fixing-Agent-Team" target="_blank" rel="noopener">Code</a><a class="link" href="https://bug-fixing-team-ncqn.onrender.com/" target="_blank" rel="noopener">Live demo</a></div></div></article>
+<article class="card project reveal" data-cat="ml"><div class="tilt-in"><div class="eyebrow">Machine learning</div><h3>WeatherSense</h3><p class="intro">Stress-testing YOLOv8 object detection under adverse weather.</p><ul><li>390K inferences: 3 YOLOv8 sizes &times; 13 synthetic weather conditions &times; 10K BDD100K images.</li><li>Accuracy dropped about 95% at night. Served with FastAPI and Docker, live on Hugging Face Spaces.</li></ul><div class="metrics"><span class="metric">390K inferences</span><span class="metric">~95% night drop</span><span class="metric">13 conditions</span></div><div class="tags"><span class="tag">YOLOv8</span><span class="tag">PyTorch</span><span class="tag">OpenCV</span><span class="tag">FastAPI</span><span class="tag">Docker</span></div><div class="links"><a class="link" href="https://github.com/21Mandar/WeatherSense" target="_blank" rel="noopener">Code</a></div></div></article>
+<article class="card project reveal" data-cat="ml"><div class="tilt-in"><div class="eyebrow">Machine learning</div><h3>Financial Fraud Detection</h3><p class="intro">Two-stage fraud pipeline on 590K+ e-commerce transactions (team project, CS 6140).</p><ul><li>Stage 1 predicts each transaction&rsquo;s expected amount; its residual feeds Stage 2 classifiers (Logistic Regression, Random Forest, DNN, XGBoost).</li><li>XGBoost was best at 0.945 AUC-ROC (0.948 with the anomaly feature, a small +0.0036 average gain); SHAP explains predictions.</li></ul><div class="metrics"><span class="metric">590K+ records</span><span class="metric">0.948 AUC-ROC</span><span class="metric">3.5% fraud</span></div><div class="tags"><span class="tag">XGBoost</span><span class="tag">PyTorch</span><span class="tag">SHAP</span><span class="tag">scikit-learn</span></div><div class="links"><a class="link" href="https://github.com/21Mandar/Financial-Fraud-Detection" target="_blank" rel="noopener">Code</a></div></div></article>
+<article class="card project reveal" data-cat="ml"><div class="tilt-in"><div class="eyebrow">Machine learning</div><h3>Dot Ball Pressure Analysis in T20 Cricket</h3><p class="intro">Unsupervised player profiling from ball-by-ball data.</p><ul><li>K-means (K=5) with PCA over 1.5M+ ball-by-ball records from 5,400+ matches, using a custom Pressure Tolerance Score.</li><li>Sorted 900+ players into archetypes and shipped the results as a Streamlit app.</li></ul><div class="metrics"><span class="metric">1.5M+ deliveries</span><span class="metric">5,400+ matches</span><span class="metric">900+ players</span></div><div class="tags"><span class="tag">K-means</span><span class="tag">PCA</span><span class="tag">Streamlit</span><span class="tag">pandas</span></div><div class="links"><a class="link" href="https://github.com/21Mandar/Dot-ball-pressure-analysis-in-T20-cricket" target="_blank" rel="noopener">Code</a></div></div></article>
+<article class="card project reveal" data-cat="data"><div class="tilt-in"><div class="eyebrow">Data engineering</div><h3>ExpenseDatamart</h3><p class="intro">Polyglot-persistence data pipeline (CS 5200 practicum).</p><ul><li>Synthetic data into 3NF SQLite, MongoDB Atlas, then a MySQL Kimball star schema (six dimensions, a transaction fact and a monthly fact).</li><li>An R Markdown report runs SQL directly over the star schema for analytics.</li></ul><div class="metrics"><span class="metric">3 databases</span><span class="metric">8-table star schema</span></div><div class="tags"><span class="tag">R</span><span class="tag">MySQL</span><span class="tag">MongoDB</span><span class="tag">SQLite</span><span class="tag">Star schema</span></div><div class="links"><a class="link" href="https://github.com/21Mandar/ExpenseDatamart" target="_blank" rel="noopener">Code</a></div></div></article>
+<article class="card project reveal" data-cat="data"><div class="tilt-in"><div class="eyebrow">Data engineering</div><h3>BRFSS Dashboard</h3><p class="intro">R Shiny dashboard over Behavioral Risk Factor Surveillance System public-health survey data.</p><ul><li>R Shiny with dplyr/tidyverse cleaning and filterable ggplot2 and plotly charts, including state-level views.</li><li>Showed wide variation in obesity prevalence across states and links between lifestyle, socioeconomic factors and chronic disease.</li></ul><div class="metrics"><span class="metric">CDC survey data</span><span class="metric">state-level views</span></div><div class="tags"><span class="tag">R</span><span class="tag">Shiny</span><span class="tag">Public health data</span><span class="tag">ggplot2</span><span class="tag">plotly</span></div><div class="links"><a class="link" href="https://github.com/21Mandar/BRFSS_Dasboard" target="_blank" rel="noopener">Code</a></div></div></article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="eyebrow">Skills</div><h2>What I work with</h2>
+    <p class="lede">Outlined in green means I&rsquo;ve used it across several projects. Hover or tap any skill to see where I used or learned it.</p>
+    <div class="skills">
+<div class="card skillgroup reveal"><h3>Languages &amp; data</h3><div class="skrow"><button type="button" class="skill strong" data-desc="A general-purpose programming language popular for data science, automation and web back ends." data-use="Used in every project here, and in my work at Caterpillar and Toyota Kirloskar Motor.">Python</button><button type="button" class="skill" data-desc="A language built for statistics, data analysis and visualization." data-use="Used in ExpenseDatamart and the BRFSS Dashboard.">R</button><button type="button" class="skill strong" data-desc="The standard language for querying and managing data in relational databases." data-use="Used in ExpenseDatamart, and with Snowflake at Caterpillar.">SQL</button><button type="button" class="skill" data-desc="A cloud data warehouse for storing and analyzing large datasets." data-use="Used for dashboards and ETL at Caterpillar.">Snowflake</button><button type="button" class="skill" data-desc="An open-source relational database management system." data-use="Used for the star-schema datamart in ExpenseDatamart.">MySQL</button><button type="button" class="skill" data-desc="A lightweight, file-based relational database that needs no server." data-use="Used for the normalized 3NF database in ExpenseDatamart.">SQLite</button><button type="button" class="skill" data-desc="A document-oriented NoSQL database that stores data as JSON-like documents." data-use="Used for document storage in ExpenseDatamart (MongoDB Atlas).">MongoDB</button><button type="button" class="skill" data-desc="A Python library for working with tabular data." data-use="Used in the Dot Ball Pressure Analysis project.">pandas</button><button type="button" class="skill" data-desc="A Python library for fast numerical computing on arrays." data-use="">NumPy</button></div></div>
+<div class="card skillgroup reveal"><h3>ML &amp; deep learning</h3><div class="skrow"><button type="button" class="skill strong" data-desc="A deep learning framework for building and training neural networks." data-use="Used in WeatherSense and the neural network models in Financial Fraud Detection.">PyTorch</button><button type="button" class="skill" data-desc="Google&#x27;s open-source framework for building and deploying machine learning models." data-use="">TensorFlow</button><button type="button" class="skill" data-desc="A Python library of classic machine learning algorithms and tools." data-use="Used in Financial Fraud Detection.">scikit-learn</button><button type="button" class="skill" data-desc="A fast gradient-boosted decision tree library, strong on tabular data." data-use="Used in Financial Fraud Detection, where it was the best-performing model.">XGBoost</button><button type="button" class="skill" data-desc="A method for explaining which features drove a model&#x27;s predictions." data-use="Used in Financial Fraud Detection to interpret the model.">SHAP</button><button type="button" class="skill" data-desc="A library for image and video processing and computer vision." data-use="Used in WeatherSense.">OpenCV</button><button type="button" class="skill strong" data-desc="A hub for pretrained models, datasets and hosted ML demo apps." data-use="Used to deploy WeatherSense and PaperPilot on Hugging Face Spaces.">Hugging Face</button><button type="button" class="skill" data-desc="The field of teaching computers to understand images and video." data-use="Used in WeatherSense and in the real-time verification system at Toyota Kirloskar Motor.">Computer Vision</button><button type="button" class="skill" data-desc="Natural language processing: getting computers to work with human language." data-use="Learned in my NLP course at Northeastern, and applied in PaperPilot.">NLP</button></div></div>
+<div class="card skillgroup reveal"><h3>LLMs &amp; agents</h3><div class="skrow"><button type="button" class="skill strong" data-desc="AI systems where an LLM plans and takes actions with tools to reach a goal." data-use="Used in Agentic RAG over SEC Filings, Agentic Trip Planner and PaperPilot&#x27;s agentic mode. Also covered in my Northeastern coursework.">Agentic AI</button><button type="button" class="skill strong" data-desc="Retrieval-augmented generation: an LLM answers using documents fetched at query time." data-use="Used in PaperPilot and Agentic RAG over SEC Filings.">RAG</button><button type="button" class="skill" data-desc="A framework for building applications around LLMs, tools and memory." data-use="Used in Agentic Trip Planner and Agentic RAG over SEC Filings. Also learned in my Agentic AI course at Northeastern.">LangChain</button><button type="button" class="skill strong" data-desc="A library for building stateful, multi-step LLM agent workflows as graphs." data-use="Used for the agent graph in Agentic RAG over SEC Filings and the memory in Agentic Trip Planner. Also learned in my Agentic AI course.">LangGraph</button><button type="button" class="skill" data-desc="Letting an LLM request structured calls to external tools and APIs." data-use="Used in Agentic Trip Planner&#x27;s tools and PaperPilot&#x27;s Claude tool-use loop.">Function Calling</button><button type="button" class="skill" data-desc="Anthropic&#x27;s API for building applications on Claude models." data-use="Used in PaperPilot&#x27;s agentic retrieval mode.">Claude API</button><button type="button" class="skill" data-desc="A library that turns text into embeddings for semantic search." data-use="Used in PaperPilot for retrieval.">Sentence-transformers</button><button type="button" class="skill" data-desc="A managed vector database for fast similarity search over embeddings." data-use="Used for the filing index in Agentic RAG over SEC Filings.">Pinecone</button><button type="button" class="skill" data-desc="A reranking model that reorders retrieved passages by relevance to the query." data-use="Used in Agentic RAG over SEC Filings.">Cohere Rerank</button><button type="button" class="skill" data-desc="Google&#x27;s family of large language models, available through an API." data-use="Used as the chat model in Agentic RAG over SEC Filings and Agentic Trip Planner.">Gemini</button></div></div>
+<div class="card skillgroup reveal"><h3>Tools &amp; deployment</h3><div class="skrow"><button type="button" class="skill strong" data-desc="A modern Python framework for building fast web APIs." data-use="Used to serve WeatherSense.">FastAPI</button><button type="button" class="skill strong" data-desc="A Python framework for turning scripts into interactive web apps." data-use="Used in PaperPilot and the Dot Ball Pressure Analysis app.">Streamlit</button><button type="button" class="skill strong" data-desc="A tool for packaging apps into portable containers." data-use="Used in the WeatherSense and PaperPilot deployments.">Docker</button><button type="button" class="skill" data-desc="Amazon&#x27;s managed platform for building, training and deploying ML models." data-use="">AWS SageMaker</button><button type="button" class="skill" data-desc="A distributed version control system for tracking code changes." data-use="Used for version control across all my GitHub projects.">Git</button><button type="button" class="skill" data-desc="GitHub&#x27;s built-in automation for running tests and CI/CD pipelines." data-use="Used for PaperPilot&#x27;s CI pipeline, which runs a 17-test suite.">GitHub Actions</button><button type="button" class="skill" data-desc="A cloud platform for deploying web apps and services." data-use="Used to deploy Agentic RAG over SEC Filings and Agentic Trip Planner.">Render</button><button type="button" class="skill" data-desc="Microsoft&#x27;s business intelligence tool for dashboards and reports." data-use="">Power BI</button></div></div>
+
+    </div>
+    <p class="mono" style="color:var(--muted);font-size:12.5px;margin-top:18px">Certification: Machine Learning Foundations (AWS Educate)</p>
+  </section>
+
+  <section id="beyond">
+    <div class="eyebrow">Beyond work</div><h2>Off the keyboard</h2>
+    <div class="beyond">
+      <article class="card reveal"><h3>National-level cricketer</h3><p>I&rsquo;ve represented my state at the national level in cricket. The sport also drives my data work, including my T20 dot-ball pressure analysis project.</p></article>
+      <article class="card reveal"><h3>Professional motorcyclist</h3><p>Outside of tech, I&rsquo;m a professional motorcyclist.</p></article>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="eyebrow">Contact</div><h2>Let&rsquo;s talk</h2>
+    <p class="lede">I&rsquo;m looking for internships and co-ops in data engineering, data science, machine learning and AI engineering. Email is the fastest way to reach me.</p>
+    <div class="contact">
+      <a class="ccard main reveal" href="mailto:mandarba3k@gmail.com"><div class="k">Email</div><div class="val">mandarba3k@gmail.com</div></a>
+      <a class="ccard reveal" href="https://www.linkedin.com/in/mandar-arun/" target="_blank" rel="noopener"><div class="k">LinkedIn</div><div class="val">mandar-arun</div></a>
+      <a class="ccard reveal" href="https://github.com/21Mandar" target="_blank" rel="noopener"><div class="k">GitHub</div><div class="val">21Mandar</div></a>
+      <a class="ccard reveal" href="tel:+18573395024"><div class="k">Phone</div><div class="val">+1 (857)-339-5024</div></a>
+      <a class="ccard reveal" href="Mandar_Arun_Resume.pdf" target="_blank" rel="noopener"><div class="k">Resume</div><div class="val">Download PDF</div></a>
+    </div>
+    <footer>&copy; 2026 Mandar Arun</footer>
+  </section>
+</main>
+</div>
+<script>
+(function(){
+  var root=document.documentElement;
+  function $(q,c){return (c||document).querySelector(q);}
+  function $$(q,c){return [].slice.call((c||document).querySelectorAll(q));}
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* theme */
+  var tb=$('#theme');
+  function label(){tb.textContent=root.getAttribute('data-theme')==='light'?'Switch to dark':'Switch to light';}
+  label();
+  tb.addEventListener('click',function(){
+    var n=root.getAttribute('data-theme')==='light'?'dark':'light';
+    root.setAttribute('data-theme',n);try{localStorage.setItem('theme',n);}catch(e){}
+    label();window.__circuitRefresh&&window.__circuitRefresh();
+  });
+
+  /* typed headline */
+  var el=$('#typed'),words=['RAG systems','agentic AI','ML pipelines','computer vision'],wi=0,ci=0,del=false;
+  if(reduce){el.textContent=words[0];}
+  else(function tick(){
+    var w=words[wi];ci+=del?-1:1;el.textContent=w.slice(0,ci);
+    var d=del?35:70;
+    if(!del&&ci===w.length){del=true;d=1400;}
+    else if(del&&ci===0){del=false;wi=(wi+1)%words.length;d=300;}
+    setTimeout(tick,d);
+  })();
+
+  /* reveal on scroll */
+  var rv=$$('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+    rv.forEach(function(n){io.observe(n);});
+  }else rv.forEach(function(n){n.classList.add('in');});
+
+  /* scrollspy + progress ring */
+  var links=$$('.sidenav a'),prog=$('.ring .prog'),C=452.4,busy=false;
+  function upd(){
+    busy=false;
+    var y=window.scrollY||0,max=Math.max(1,document.documentElement.scrollHeight-innerHeight);
+    prog.style.strokeDashoffset=(C*(1-Math.min(1,y/max))).toFixed(1);
+    var pick=null;
+    links.forEach(function(a){var s=document.getElementById(a.getAttribute('href').slice(1));if(s&&s.getBoundingClientRect().top<=innerHeight*0.35)pick=a;});
+    if(innerHeight+y>=document.documentElement.scrollHeight-4)pick=links[links.length-1];
+    links.forEach(function(a){a.classList.toggle('active',a===pick);});
+  }
+  function req(){if(!busy){busy=true;requestAnimationFrame(upd);}}
+  window.addEventListener('scroll',req,{passive:true});window.addEventListener('resize',req);upd();
+
+  /* project filter */
+  var fb=$$('.fbtn'),cards=$$('.project');
+  fb.forEach(function(b){b.addEventListener('click',function(){
+    fb.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+    var f=b.dataset.f;cards.forEach(function(c){c.classList.toggle('hide',f!=='all'&&c.dataset.cat!==f);c.classList.add('in');});
+    req();
+  });});
+
+  /* 3D tilt */
+  if(!reduce&&window.matchMedia&&matchMedia('(hover:hover)').matches){
+    cards.forEach(function(c){
+      c.addEventListener('mousemove',function(e){
+        var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+        c.style.transition='transform .08s';
+        c.style.transform='perspective(900px) rotateX('+(-y*6).toFixed(2)+'deg) rotateY('+(x*7).toFixed(2)+'deg) translateY(-3px)';
+      });
+      c.addEventListener('mouseleave',function(){c.style.transition='transform .35s';c.style.transform='';});
+    });
+  }
+
+  /* skill dialogs */
+  var tip=document.createElement('div');tip.className='tip';tip.setAttribute('role','tooltip');document.body.appendChild(tip);
+  var cur=null;
+  function show(b){
+    hide();cur=b;b.classList.add('hot');tip.textContent='';
+    var d=document.createElement('span');d.textContent=b.dataset.desc;tip.appendChild(d);
+    if(b.dataset.use){var u=document.createElement('span');u.className='u';u.textContent=b.dataset.use;tip.appendChild(u);}
+    tip.classList.add('show');
+    var r=b.getBoundingClientRect(),t=tip.getBoundingClientRect(),m=10;
+    var x=Math.max(m,Math.min(r.left+r.width/2-t.width/2,innerWidth-t.width-m)),y=r.top-t.height-12;
+    if(y<m)y=r.bottom+12;tip.style.left=x+'px';tip.style.top=y+'px';
+  }
+  function hide(){if(cur)cur.classList.remove('hot');cur=null;tip.classList.remove('show');}
+  $$('.skill').forEach(function(b){
+    b.addEventListener('mouseenter',function(){show(b);});b.addEventListener('mouseleave',hide);
+    b.addEventListener('focus',function(){show(b);});b.addEventListener('blur',hide);
+    b.addEventListener('click',function(e){e.stopPropagation();cur===b?hide():show(b);});
+  });
+  document.addEventListener('click',hide);window.addEventListener('scroll',hide,{passive:true});
+
+  /* circuit traces: draw in as you scroll, colour follows the theme */
+  var cv=document.createElement('canvas');cv.id='circuit';cv.setAttribute('aria-hidden','true');
+  document.body.insertBefore(cv,document.body.firstChild);
+  var ctx=cv.getContext('2d'),P=.55,vw,vh,dpr,traces=[],dirty=true,rgb='52,211,153',
+      DIRS=[[1,0],[1,1],[0,1],[-1,1],[-1,0],[-1,-1],[0,-1],[1,-1]];
+  function rng(a){return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+  function readColor(){rgb=(getComputedStyle(root).getPropertyValue('--trace')||rgb).trim();dirty=true;}
+  function build(){
+    vw=innerWidth;vh=innerHeight;dpr=Math.min(window.devicePixelRatio||1,2);
+    cv.width=Math.round(vw*dpr);cv.height=Math.round(vh*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);
+    var worldH=document.documentElement.scrollHeight*P+vh,n=Math.round(worldH/vh*(vw<700?4:7)),r=rng(Math.round(vw/40)+11);
+    traces=[];
+    for(var i=0;i<n;i++){
+      var x=r()*vw,y=r()*worldH,d=Math.floor(r()*8),segs=3+Math.floor(r()*4),pts=[[x,y]],cum=[0],tot=0,ymin=y,ymax=y;
+      for(var s=0;s<segs;s++){
+        var L=45+r()*105;
+        if(s>0){var q=r();d=(d+(q<.55?(q<.275?1:7):0))%8;}
+        var nx=x+DIRS[d][0]*L,ny=y+DIRS[d][1]*L;tot+=Math.hypot(nx-x,ny-y);x=nx;y=ny;pts.push([x,y]);cum.push(tot);
+        if(y<ymin)ymin=y;if(y>ymax)ymax=y;
+      }
+      traces.push({pts:pts,cum:cum,tot:tot,cy:(ymin+ymax)/2,ymin:ymin,ymax:ymax});
+    }
+    readColor();
+  }
+  function cl(v){return v<0?0:v>1?1:v;}
+  function draw(){
+    dirty=false;ctx.clearRect(0,0,vw,vh);var oy=-(window.scrollY||0)*P;
+    ctx.lineJoin='round';ctx.lineCap='round';
+    traces.forEach(function(t){
+      if(t.ymax+oy<-30||t.ymin+oy>vh+30)return;
+      var sy=t.cy+oy,prog=reduce?1:cl((vh*.95-sy)/(vh*.5)),a=cl(sy/(vh*.18)+.15);
+      if(prog<=0||a<=0)return;
+      var len=t.tot*prog,hx=t.pts[0][0],hy=t.pts[0][1]+oy;
+      ctx.strokeStyle='rgba('+rgb+','+(.24*a).toFixed(3)+')';ctx.lineWidth=1.4;
+      ctx.beginPath();ctx.moveTo(hx,hy);
+      for(var k=1;k<t.pts.length;k++){
+        var a0=t.pts[k-1],a1=t.pts[k];
+        if(t.cum[k]<=len){hx=a1[0];hy=a1[1]+oy;ctx.lineTo(hx,hy);}
+        else{var f=(len-t.cum[k-1])/(t.cum[k]-t.cum[k-1]);if(f>0){hx=a0[0]+(a1[0]-a0[0])*f;hy=a0[1]+(a1[1]-a0[1])*f+oy;ctx.lineTo(hx,hy);}break;}
+      }
+      ctx.stroke();
+      ctx.fillStyle='rgba('+rgb+','+(.55*a).toFixed(3)+')';
+      ctx.beginPath();ctx.arc(t.pts[0][0],t.pts[0][1]+oy,2.4,0,6.283);ctx.fill();
+      if(prog>=.999){var e=t.pts[t.pts.length-1];ctx.beginPath();ctx.arc(e[0],e[1]+oy,3.8,0,6.283);ctx.fill();
+        ctx.strokeStyle='rgba('+rgb+','+(.3*a).toFixed(3)+')';ctx.beginPath();ctx.arc(e[0],e[1]+oy,7.5,0,6.283);ctx.stroke();}
+      else{var g=ctx.createRadialGradient(hx,hy,0,hx,hy,10);g.addColorStop(0,'rgba('+rgb+','+(.9*a).toFixed(3)+')');g.addColorStop(1,'rgba('+rgb+',0)');
+        ctx.fillStyle=g;ctx.beginPath();ctx.arc(hx,hy,10,0,6.283);ctx.fill();}
+    });
+  }
+  window.__circuitRefresh=readColor;
+  (function loop(){if(dirty)draw();requestAnimationFrame(loop);})();
+  window.addEventListener('scroll',function(){dirty=true;},{passive:true});
+  window.addEventListener('resize',build);window.addEventListener('load',function(){setTimeout(build,150);});
+  build();
+})();
+</script>
+</body>
+</html>

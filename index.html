@@ -52,6 +52,7 @@ main{padding:44px 0 80px;min-width:0}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
 .stat{padding:16px 18px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
 .stat .v{font-size:30px;font-weight:800;line-height:1.1}
+.stat .vs{font-size:.55em;font-weight:700;opacity:.8}
 .stat:nth-child(1) .v{color:var(--accent)}.stat:nth-child(2) .v{color:var(--amber)}.stat:nth-child(3) .v{color:var(--sky)}
 .stat .l{font-size:11.5px;color:var(--muted);margin-top:6px;line-height:1.45}
 section{padding:52px 0 8px;border-top:1px solid var(--line);scroll-margin-top:20px}
@@ -156,9 +157,9 @@ footer{padding:30px 0 10px;color:var(--muted);font-size:13px}
   <div class="intro-block">
     <p class="lead reveal">Data Science student at Northeastern building <b>RAG</b>, <b>agentic AI</b> and <b>machine learning</b> systems. Before grad school: an Associate Data Engineer at Caterpillar and an Associate Python Developer at Toyota Kirloskar Motor, with a twist of Mechanical Engineering.</p>
     <div class="stats reveal">
-      <div class="stat"><div class="v">810</div><div class="l">agent-pipeline runs on A100/A40 GPUs</div></div>
-      <div class="stat"><div class="v">67% &rarr; 3%</div><div class="l">task success after one wrong ID in a tool result (Qwen3-14B)</div></div>
-      <div class="stat"><div class="v">3+ &middot; 15+</div><div class="l">reporting pipelines delivered at Caterpillar, used by 15+ people</div></div>
+      <div class="stat"><div class="v">67% &rarr; 3%</div><div class="l">task success after one wrong ID in a tool result, across 810 GPU runs (Qwen3-14B)</div></div>
+      <div class="stat"><div class="v">0.93 <span class="vs">vs</span> 0.64</div><div class="l">simple retrieval ladder beat my diagnosis agent on 14 labeled questions (SEC filings)</div></div>
+      <div class="stat"><div class="v">15+</div><div class="l">procurement employees using the supplier dashboard I built at Caterpillar</div></div>
       <div class="stat"><div class="v">390K</div><div class="l">inferences in a weather stress test (~95% night drop)</div></div>
     </div>
   </div>
@@ -167,10 +168,10 @@ footer{padding:30px 0 10px;color:var(--muted);font-size:13px}
     <div class="eyebrow">Experience</div><h2>Where I&rsquo;ve worked</h2>
     <p class="lede">Three reporting pipelines at Caterpillar, then a real-time vision system on a Toyota assembly line.</p>
     <div class="snaps reveal">
-      <div class="snap"><div class="v">&lt; 2 s</div><div class="l">verification latency on the assembly line</div></div>
-      <div class="snap"><div class="v">+35%</div><div class="l">accuracy over manual verification</div></div>
-      <div class="snap"><div class="v">3+</div><div class="l">reporting pipelines delivered at Caterpillar</div></div>
-      <div class="snap"><div class="v">15+</div><div class="l">procurement employees using the supplier dashboard</div></div>
+      <div class="snap"><div class="v">&lt; 2 s</div><div class="l">verification latency on the Toyota assembly line</div></div>
+      <div class="snap"><div class="v">+35%</div><div class="l">accuracy over manual verification at Toyota</div></div>
+      <div class="snap"><div class="v">3+</div><div class="l">end-to-end reporting pipelines delivered at Caterpillar</div></div>
+      <div class="snap"><div class="v">10+</div><div class="l">KPIs on the Caterpillar systems dashboard</div></div>
     </div>
     <div class="stack">
       <article class="card reveal">
